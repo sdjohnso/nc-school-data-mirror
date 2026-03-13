@@ -1,0 +1,17 @@
+{
+  "source": "NC DPI School Report Cards",
+  "source_url": "https://www.dpi.nc.gov/src-data-set-2023-2024/open",
+  "data_year": 2024,
+  "last_pull_started": "2026-03-13T00:16:33.167374+00:00",
+  "last_pull_completed": "2026-03-13T00:16:33.167383+00:00",
+  "total_schools": 2715,
+  "grade_distribution": {
+    "A": 194,
+    "B": 526,
+    "C": 1009,
+    "D": 705,
+    "F": 163,
+    "No Grade": 118
+  },
+  "status": "success"
+}
